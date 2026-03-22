@@ -1,23 +1,23 @@
 # 💻 Agustina Gómez – Portfolio QA / IT
 
-## 🔗 Navegación
-- [Sobre mi](#sobre-mi)
+## Navegación
+- [ Sobre mi](#sobre-mi)
 - [Proyectos](#proyectos)
 - [Habilidades](#habilidades)
 - [Contacto](#contacto)
 
 ---
 
-## 👩‍💻 Sobre mi
+## Sobre mi
 Soy QA Tester Jr y Técnica en IT con conocimientos en frontend.  
 Tengo experiencia en testing manual, documentación de bugs y trabajo con herramientas ágiles.  
 Busco mi primera oportunidad en IT para seguir creciendo profesionalmente.
 
 ---
 
-## 🚀 Proyectos
+## Proyectos
 
-### 🧪 Testing QA – E-commerce
+### Testing QA – E-commerce
 Proyecto de testing manual sobre una aplicación e-commerce.
 
 - Casos de prueba  
@@ -32,7 +32,7 @@ https://drive.google.com/file/d/1ZULrVo15u42Pjs2mtXqWtLrUNW_nTPLT/view?usp=shari
 
 ---
 
-### 🌐 Proyecto Web – Jóvenes a Programar
+### Proyecto Web – Jóvenes a Programar
 E-commerce desarrollado con HTML, CSS y JavaScript.
 
 🔗 Demo:  
@@ -40,7 +40,7 @@ https://jimenaagomez.github.io/home.html
 
 ---
 
-### ⚛️ E-commerce en React
+### E-commerce en React
 Aplicación web con carrito de compras y consumo de API.
 
 🔗 Demo:  
@@ -48,7 +48,7 @@ https://react-e-commerce-eight.vercel.app/
 
 ---
 
-## 🧠 Habilidades
+## Habilidades
 - Testing manual  
 - Casos de prueba y bugs  
 - API testing  
@@ -57,6 +57,6 @@ https://react-e-commerce-eight.vercel.app/
 
 ---
 
-## 📫 Contacto
+## Contacto
 📧 emmagomezx@hotmail.com  
 🔗 LinkedIn: (https://www.linkedin.com/in/agustina-g%C3%B3mez-comotto-16803a1a6/)
