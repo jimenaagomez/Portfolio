@@ -1,4 +1,4 @@
-# 💻 Agustina Gómez – Portfolio QA / IT
+# Agustina Gómez – Portfolio QA / IT
 
 ## Navegación
 - [ Sobre mi](#sobre-mi)
@@ -35,7 +35,7 @@ https://drive.google.com/file/d/1ZULrVo15u42Pjs2mtXqWtLrUNW_nTPLT/view?usp=shari
 ### Proyecto Web – Jóvenes a Programar
 E-commerce desarrollado con HTML, CSS y JavaScript.
 
-🔗 Demo:  
+Demo:  
 https://jimenaagomez.github.io/home.html  
 
 ---
@@ -43,7 +43,7 @@ https://jimenaagomez.github.io/home.html
 ### E-commerce en React
 Aplicación web con carrito de compras y consumo de API.
 
-🔗 Demo:  
+Demo:  
 https://react-e-commerce-eight.vercel.app/  
 
 ---
@@ -58,5 +58,5 @@ https://react-e-commerce-eight.vercel.app/
 ---
 
 ## Contacto
-📧 emmagomezx@hotmail.com  
-🔗 LinkedIn: (https://www.linkedin.com/in/agustina-g%C3%B3mez-comotto-16803a1a6/)
+emmagomezx@hotmail.com  
+LinkedIn: (https://www.linkedin.com/in/agustina-g%C3%B3mez-comotto-16803a1a6/)
